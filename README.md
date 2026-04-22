@@ -87,4 +87,4 @@ The goal of this project is to provide a scalable backend system for managing an
 
 ## 👨‍💻 Author
 
-**Darshan Kaladiya**
+**Darshan Kaladiya** - www.linkedin.com/in/darshan-kaladiya-968093346
